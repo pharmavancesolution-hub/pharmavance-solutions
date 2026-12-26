@@ -1,0 +1,6 @@
+{
+  "name": "PharmaVance Solutions",
+  "description": "Pharmaceutical QA, QMS, Validation & Qualification, Computerized System Validation (CSV), Regulatory Affairs, Artwork, and Technical Documentation consulting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
